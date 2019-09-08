@@ -4,4 +4,4 @@ obsah druhej stranky
 def print(text):
     print(text)
 ```
-[hlavna stranka]()
+[hlavna stranka](..)
