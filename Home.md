@@ -7,5 +7,6 @@ bezny text
 - jeden
 - dva
 
+[podstranka](wiki/page2)
 
 
