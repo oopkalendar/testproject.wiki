@@ -12,4 +12,5 @@ bezny text
 pridany riadok
 
 :smile: 
+:key:
 
