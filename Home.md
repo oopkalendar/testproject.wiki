@@ -9,4 +9,6 @@ bezny text
 
 [podstranka](wiki/page2)
 
+pridany riadok
+
 
